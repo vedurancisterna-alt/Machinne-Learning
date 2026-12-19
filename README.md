@@ -45,6 +45,28 @@ Machinne-Learning/
 - **Correlaciones iniciales:** `MedInc` muestra la asociación lineal más fuerte con el valor mediano de la vivienda ($r = 0,688$; $p < 0,001$). También se observa alta colinealidad entre `Latitude` y `Longitude` ($r = -0,925$) y entre `AveRooms` y `AveBedrms` ($r = 0,848$).
 - **Proyección a Fase 2:** Se realizará primero la partición entrenamiento/prueba (*train/test split*) antes de ajustar cualquier transformador de escala (evitando *data leakage*), para luego comparar modelos de regresión supervisada evaluando el error en dólares (RMSE y MAE).
 
+---
+
+## Fase 2: Implementación de modelos de regresión supervisada
+
+Notebook [`F2_Regresion.ipynb`](F2_Regresion.ipynb) e informe `MCDI504_S2_1_GRUPO2` (Formativa 2). Se entrenan tres modelos para estimar `MedHouseVal` y se comparan sobre las **mismas 4.128 zonas de prueba** (partición 80/20, `random_state = 42`):
+
+| Modelo | MSE | RMSE | R² |
+|---|---|---|---|
+| Regresión lineal simple (`MedInc`) | 0,7091 | 0,8421 (USD 84.209) | 0,4589 |
+| Árbol de decisión (`max_depth = 9`) | 0,4151 | 0,6443 (USD 64.426) | 0,6833 |
+| Red neuronal MLP (1 capa de 100 neuronas) | 0,3017 | 0,5493 (USD 54.930) | 0,7697 |
+
+- **Sin fuga de información:** la partición se hace antes de todo ajuste; el escalador, la elección del predictor y la profundidad del árbol usan solo entrenamiento.
+- **Limitación principal:** los tres modelos subestiman las zonas de alto valor y las del tope censurado (USD 500.001).
+
+### Cómo reproducir la Fase 2
+
+1. Crear un entorno con Python 3.13 e instalar las dependencias: `pip install -r requirements.txt`.
+2. Abrir `F2_Regresion.ipynb` desde la raíz del repositorio y ejecutar *Restart Kernel → Run All* (unos 20 segundos).
+3. El notebook lee `datos/california_housing.csv` (o lo descarga con `fetch_california_housing` si no existe), guarda las figuras `F2_fig*.png` en `figures/` y las tablas de resultados en `resultados/`.
+
 ### Registro de cambios
 
 - **17/12/2026:** Se actualizó el flujo exploratorio completo en `notebooks/F1_Definicion.ipynb` (inspección estructural, estadística descriptiva, análisis IQR, visualizaciones y correlaciones con p-valores), se incorporó el informe final `docs/MCDI504_S1_1_GRUPO2.pdf` y se organizaron las figuras en `figures/`.
+- **19/12/2026:** Se agregó la Fase 2: notebook `F2_Regresion.ipynb` (regresión lineal simple, árbol de decisión y red neuronal, con MSE, RMSE y R² en prueba), figuras `figures/F2_fig*.png`, tablas en `resultados/`, `requirements.txt` con versiones fijadas e informe `MCDI504_S2_1_GRUPO2`.
