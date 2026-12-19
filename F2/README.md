@@ -1,4 +1,7 @@
-# Fase 2: Implementación de modelos de regresión supervisada (Formativa 2)
+# F2 · Formativa 2: Avance del proyecto, Fase 2
+
+- **Peso:** 0 % · **Plazo en Canvas:** 17-01-2027 (el docente pidió entregarla cuanto antes) · **Estado:** en revisión del grupo.
+- Es la base de la Fase 2 dentro de la Sumativa 2 (carpeta `S2/`).
 
 | Archivo | Contenido |
 |---|---|
