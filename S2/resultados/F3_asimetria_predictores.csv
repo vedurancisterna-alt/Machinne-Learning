@@ -1,0 +1,9 @@
+,Asimetría original,Máximo original,Asimetría con log1p,Transformación
+AveBedrms,23.170745973687726,25.636363636363637,8.662133861191284,log1p + StandardScaler
+AveOccup,88.05266267648584,1243.3333333333333,4.264824580541031,log1p + StandardScaler
+AveRooms,18.607089994045165,141.9090909090909,1.3383403407346643,log1p + StandardScaler
+HouseAge,0.06345344873089619,52.0,,StandardScaler
+Latitude,0.4615035022813601,41.95,,StandardScaler
+Longitude,-0.28841805027082595,-114.31,,StandardScaler
+MedInc,1.6340895816658418,15.0001,,StandardScaler
+Population,5.276130929929828,35682.0,-1.0346747885018073,log1p + StandardScaler

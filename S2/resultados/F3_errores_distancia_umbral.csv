@@ -1,0 +1,4 @@
+Grupo de zonas de prueba,n,Mediana |valor − umbral| (USD),% a menos de USD 50.000 del umbral
+Bien clasificadas,3670,116025.0,0.16430517711171663
+Falsos negativos,302,42724.99999999999,0.5331125827814569
+Falsos positivos,156,34875.000000000015,0.7051282051282052

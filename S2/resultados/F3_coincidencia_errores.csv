@@ -1,0 +1,5 @@
+,Falsos negativos,Falsos positivos,Todos los errores
+En las 3 redes,250,113,363
+En 2 redes,34,39,73
+En solo 1 red,56,42,98
+Total distinto (unión),340,194,534

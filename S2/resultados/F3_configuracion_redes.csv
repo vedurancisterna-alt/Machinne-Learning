@@ -1,0 +1,4 @@
+Red,Capas ocultas,Neuronas por capa,Parámetros (pesos + sesgos),Activación,Salida,Optimizador,Épocas ejecutadas,Mejor exactitud validación interna
+Red 1 (100),1,100,1001,relu,logistic,adam,35,0.8940677966101694
+Red 2 (100-50),2,100-50,6001,relu,logistic,adam,32,0.9061743341404358
+Red 3 (100-50-25),3,100-50-25,7251,relu,logistic,adam,20,0.887409200968523
